@@ -1,0 +1,5 @@
+configuracao,quadros_com_bola,total,quadros_com_varios_candidatos,segundos_por_quadro
+"yolo26n generico (classe sports ball), 640 px, conf 0.25",42,66,0,0.27
+"yolo26n generico, 1280 px, conf 0.25",60,66,1,0.43
+"yolo26n generico, 1280 px, conf 0.05",66,66,39,0.34
+"detector de bola Roboflow, 1280 px, conf 0.15",63,66,7,5.45

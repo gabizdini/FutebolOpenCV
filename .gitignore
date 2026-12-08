@@ -1,0 +1,7 @@
+# Pesos e vídeos são grandes e podem ser baixados de novo com: python preparar.py
+models/
+data/videos/
+*.pt
+
+__pycache__/
+*.pyc

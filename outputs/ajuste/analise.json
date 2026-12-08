@@ -1,0 +1,155 @@
+{
+  "clipe": "ajuste",
+  "video": "data\\videos\\08fd33_0.mp4",
+  "inicio": 475,
+  "fim": 540,
+  "fps": 25.0,
+  "ultralytics": "8.4.230",
+  "parametros": {
+    "clipes": {
+      "ajuste": {
+        "video": "data/videos/08fd33_0.mp4",
+        "inicio": 475,
+        "fim": 540
+      },
+      "avaliacao": {
+        "video": "data/videos/573e61_0.mp4",
+        "inicio": 545,
+        "fim": 615
+      }
+    },
+    "pesos": {
+      "deteccao": "models/yolo26n.pt",
+      "bola": "models/football-ball-detection.pt",
+      "pose": "models/yolo26n-pose.pt",
+      "segmentacao": "models/yolo26n-seg.pt",
+      "profundidade": "models/yolo26n-depth.pt"
+    },
+    "rastreador": "bytetrack.yaml",
+    "jogador_imgsz": 1280,
+    "jogador_conf": 0.1,
+    "bola_classe": 0,
+    "bola_imgsz": 1280,
+    "bola_conf": 0.15,
+    "bola_roi": 640,
+    "pose_imgsz": 320,
+    "pose_max_jogadores": 4,
+    "pose_conf": 0.3,
+    "seg_imgsz": 1280,
+    "prof_imgsz": 768,
+    "associacao_iou": 0.3,
+    "contato": 0.45,
+    "afastamento": 0.7,
+    "margem_empate": 0.05,
+    "movimento_min": 0.05,
+    "perna_min": 0.035,
+    "voo_minimo_s": 0.12,
+    "lacuna_max": 4,
+    "pose_momentos_offset": 3
+  },
+  "passe": {
+    "passador": 18,
+    "recebedor": 13,
+    "saida": 484,
+    "recepcao": 523,
+    "chute": 485,
+    "duracao": 1.56,
+    "status": "CONCLUIDO",
+    "motivo": "",
+    "pose_confirmou_chute": true,
+    "recepcao_estimada": false
+  },
+  "bola_perdida": {
+    "sem_deteccao": [
+      494,
+      495
+    ],
+    "sem_posicao": []
+  },
+  "momentos_profundidade": {
+    "saida": 484,
+    "trajeto": 503,
+    "recepcao": 523
+  },
+  "profundidade": [
+    {
+      "momento": "saida",
+      "quadro": 484,
+      "id": 18,
+      "mediana": 5.474,
+      "pixels": 1750,
+      "regiao": "mascara",
+      "mais_proximo": 18
+    },
+    {
+      "momento": "saida",
+      "quadro": 484,
+      "id": 13,
+      "mediana": 5.832,
+      "pixels": 1735,
+      "regiao": "mascara",
+      "mais_proximo": 18
+    },
+    {
+      "momento": "trajeto",
+      "quadro": 503,
+      "id": 18,
+      "mediana": 4.959,
+      "pixels": 1702,
+      "regiao": "mascara",
+      "mais_proximo": 18
+    },
+    {
+      "momento": "trajeto",
+      "quadro": 503,
+      "id": 13,
+      "mediana": 5.245,
+      "pixels": 1559,
+      "regiao": "mascara",
+      "mais_proximo": 18
+    },
+    {
+      "momento": "recepcao",
+      "quadro": 523,
+      "id": 18,
+      "mediana": 5.247,
+      "pixels": 2131,
+      "regiao": "mascara",
+      "mais_proximo": 18
+    },
+    {
+      "momento": "recepcao",
+      "quadro": 523,
+      "id": 13,
+      "mediana": 5.845,
+      "pixels": 1729,
+      "regiao": "mascara",
+      "mais_proximo": 18
+    }
+  ],
+  "pose": [
+    {
+      "momento": "preparacao",
+      "quadro": 482,
+      "pontos_baixa_confianca_ou_ocultos": ""
+    },
+    {
+      "momento": "chute",
+      "quadro": 485,
+      "pontos_baixa_confianca_ou_ocultos": ""
+    },
+    {
+      "momento": "finalizacao",
+      "quadro": 488,
+      "pontos_baixa_confianca_ou_ocultos": ""
+    }
+  ],
+  "caixa_vs_mascara": {
+    "quadro": 485,
+    "id": 18,
+    "pixels_caixa": 3234,
+    "pixels_mascara_na_caixa": 1646,
+    "pixels_extras_da_caixa": 1588,
+    "percentual_extra": 49.1
+  }
+}

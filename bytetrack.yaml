@@ -1,0 +1,8 @@
+# Configuração do ByteTrack usada no trabalho (baseada no padrão da Ultralytics).
+tracker_type: bytetrack
+track_high_thresh: 0.25   # confiança mínima para a primeira associação
+track_low_thresh: 0.1     # detecções fracas entram na segunda associação
+new_track_thresh: 0.25    # confiança mínima para criar um novo ID
+track_buffer: 50          # quadros que um ID perdido é mantido (2 s a 25 FPS)
+match_thresh: 0.8         # limiar de associação
+fuse_score: true
