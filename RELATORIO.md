@@ -120,7 +120,3 @@ No ajuste, as dificuldades principais foram:
 
 1. A distinção entre passe de primeira e condução, resolvida com o ajuste dos limiares.
 2. A panorâmica da câmera, que deslocava a trajetória desenhada até a compensação por fluxo óptico.
-
-## 9. Uso de IA
-
-O assistente Claude (Anthropic) ajudou na implementação do código e na redação deste relatório. O grupo é responsável pela escolha dos trechos, pela anotação manual, pela revisão dos resultados e pela apresentação.
